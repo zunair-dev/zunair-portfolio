@@ -1,1184 +1,345 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Muhammad Zunair — Technical Team Lead, AI &amp; SaaS</title>
+  <meta name="description" content="Muhammad Zunair is a Technical Team Lead in Dubai building AI-native SaaS — an AI CRM at berto.ai and a multi-tenant real estate platform at HappyTenant. Ruby on Rails, LLMs, payments, architecture.">
+  <meta name="theme-color" content="#f4f1ea" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e0f0c" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://www.zunair.dev/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.zunair.dev/">
+  <meta property="og:title" content="Muhammad Zunair — Technical Team Lead, AI &amp; SaaS">
+  <meta property="og:description" content="I build AI-native SaaS that does the work, not just the dashboards. Rails, LLMs, payments, architecture — and the teams that ship them.">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/site.css">
+  <script>
+    (function () {
+      var t = localStorage.getItem('theme');
+      if (t) document.documentElement.dataset.theme = t;
+    })();
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Muhammad Zunair",
+    "jobTitle": "Technical Team Lead",
+    "url": "https://www.zunair.dev/",
+    "email": "mailto:zunair.dev@gmail.com",
+    "address": { "@type": "PostalAddress", "addressLocality": "Dubai", "addressCountry": "AE" },
+    "alumniOf": "University of Engineering and Technology, Lahore",
+    "sameAs": ["https://github.com/zunair-dev", "https://www.linkedin.com/in/zunairze/"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
 
-    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <header class="bar">
+    <a class="mark" href="#top" aria-label="Muhammad Zunair, home">MZ<span>.</span></a>
+    <nav aria-label="Sections">
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#approach">Approach</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="bar-tools">
+      <button class="kbd-hint" type="button" data-open-palette aria-label="Open command menu">
+        <kbd>⌘</kbd><kbd>K</kbd>
+      </button>
+      <button class="theme" type="button" aria-label="Toggle colour theme" data-theme-toggle>
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z" fill="currentColor"/></svg>
+      </button>
+    </div>
+  </header>
 
-    <title>Muhammad Zunair</title>
-    <meta content="" name="description" />
-    <meta content="" name="keywords" />
-
-    <!-- Favicons -->
-    <link href="./Muhammad Zunair_files/favicon.jpg" rel="icon" />
-    <link href="./Muhammad Zunair_files/favicon.jpg" rel="apple-touch-icon" />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
-    />
-
-    <!-- Google Fonts -->
-    <link href="./Muhammad Zunair_files/css" rel="stylesheet" />
-
-    <!-- Vendor CSS Files -->
-    <link href="./Muhammad Zunair_files/bootstrap.min.css" rel="stylesheet" />
-    <link href="./Muhammad Zunair_files/icofont.min.css" rel="stylesheet" />
-    <!-- <link href="./Muhammad Zunair_files/icofont.css" rel="stylesheet"> -->
-
-    <!-- <link href="./Muhammad Zunair_files/boxicons.min.css" rel="stylesheet"> -->
-    <link
-      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
-      rel="stylesheet"
-    />
-    <link href="./Muhammad Zunair_files/venobox.css" rel="stylesheet" />
-    <link
-      href="./Muhammad Zunair_files/owl.carousel.min.css"
-      rel="stylesheet"
-    />
-    <link href="./Muhammad Zunair_files/aos.css" rel="stylesheet" />
-
-    <!-- Template Main CSS File -->
-    <link href="./Muhammad Zunair_files/style.css" rel="stylesheet" />
-  </head>
-
-  <body
-    data-aos-easing="ease-in-out-back"
-    data-aos-duration="1000"
-    data-aos-delay="0"
-  >
-    <!-- ======= Mobile nav toggle button ======= -->
-    <button type="button" class="mobile-nav-toggle d-xl-none">
-      <i class="icofont-navigation-menu"></i>
-    </button>
-
-    <!-- ======= Header ======= -->
-    <header id="header">
-      <div class="d-flex flex-column">
-        <div class="profile">
-          <img
-            src="./Muhammad Zunair_files/dp.png"
-            alt=""
-            class="img-fluid rounded-circle"
-          />
-          <h1 class="text-light">
-            <a href="https://zunair-dev.github.io/portfolio/index.html"
-              >Muhammad <br />
-              Zunair</a
-            >
-          </h1>
-          <div class="social-links mt-3 text-center">
-            <a href="https://github.com/zunair-dev" class="github"
-              ><i class="bx bxl-github"></i
-            ></a>
-            <a href="https://www.facebook.com/zunairZe/" class="facebook"
-              ><i class="bx bxl-facebook"></i
-            ></a>
-            <a href="https://www.instagram.com/zunair_ze" class="instagram"
-              ><i class="bx bxl-instagram"></i
-            ></a>
-            <a
-              href="https://api.whatsapp.com/send/?phone=923044885908&amp;text=I%27m+from+your+website&amp;app_absent=0"
-              class="google-plus"
-              ><i class="bx bxl-whatsapp"></i
-            ></a>
-            <a href="https://www.linkedin.com/in/zunairze/" class="linkedin"
-              ><i class="bx bxl-linkedin"></i
-            ></a>
-          </div>
-        </div>
-
-        <nav class="nav-menu">
-          <ul>
-            <li class="active">
-              <a href="https://zunair-dev.github.io/portfolio/#hero"
-                ><i class="bx bx-home"></i> <span>Home</span></a
-              >
-            </li>
-            <li class="">
-              <a href="https://zunair-dev.github.io/portfolio/#about"
-                ><i class="bx bx-user"></i> <span>About</span></a
-              >
-            </li>
-            <li class="">
-              <a href="https://zunair-dev.github.io/portfolio/#resume"
-                ><i class="bx bx-file-blank"></i> <span>Resume</span></a
-              >
-            </li>
-            <li class="">
-              <a href="https://zunair-dev.github.io/portfolio/#portfolio"
-                ><i class="bx bx-book-content"></i> Portfolio</a
-              >
-            </li>
-            <li>
-              <a href="https://zunair-dev.github.io/portfolio/#services"
-                ><i class="bx bx-list-ul"></i> Top Skills</a
-              >
-            </li>
-            <li>
-              <a href="https://zunair-dev.github.io/portfolio/#contact"
-                ><i class="bx bx-envelope"></i> Contact</a
-              >
-            </li>
-          </ul>
-        </nav>
-        <!-- .nav-menu -->
-        <button type="button" class="mobile-nav-toggle d-xl-none">
-          <i class="icofont-navigation-menu"></i>
-        </button>
-      </div>
-    </header>
-    <!-- End Header -->
-
-    <!-- ======= Hero Section ======= -->
-    <section
-      id="hero"
-      class="d-flex flex-column justify-content-center align-items-center"
-    >
-      <div class="hero-container aos-init aos-animate" data-aos="fade-in">
-        <h1 style="font-size: 70px">Muhammad Zunair</h1>
-        <p>
-          I'm a
-          <span
-            class="typed"
-            data-typed-items="Technical Team Lead, Lead Software Engineer, AI/LLM Engineer, RoR Developer"
-            >Technical Team Lead</span
-          ><span class="typed-cursor"></span>
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <p class="eyebrow reveal">
+        <span class="dot" aria-hidden="true"></span>
+        <span>Dubai · <span data-clock>--:--</span> GST · leading engineering at berto.ai</span>
+      </p>
+      <h1 class="reveal">
+        I build <em>AI-native</em> software<br>
+        that does the work&nbsp;—<br>
+        <span class="muted">not just the dashboards.</span>
+      </h1>
+      <div class="hero-foot reveal">
+        <p class="lede">
+          I'm Muhammad Zunair, a Technical Team Lead with 6+ years shipping production SaaS.
+          I turn large language models into features people rely on every day — and build the
+          payments, APIs and architecture underneath them, along with the teams that keep them running.
         </p>
+        <div class="cta">
+          <a class="btn primary" href="mailto:zunair.dev@gmail.com">Start a conversation <span aria-hidden="true">→</span></a>
+          <a class="btn" href="#work">See the work</a>
+        </div>
       </div>
+
+      <dl class="stats reveal" aria-label="At a glance">
+        <div><dt>Years shipping</dt><dd data-count="6">6</dd><span>+</span></div>
+        <div><dt>Domain packs owned</dt><dd data-count="30">30</dd><span>+</span></div>
+        <div><dt>Payment rails built</dt><dd data-count="3">3</dd></div>
+        <div><dt>Products leading now</dt><dd data-count="2">2</dd></div>
+      </dl>
     </section>
-    <!-- End Hero -->
 
-    <main id="main">
-      <!-- ======= About Section ======= -->
-      <section id="about" class="about">
-        <div class="container">
-          <div class="section-title">
-            <h2>About</h2>
-            <p>
-              Software engineer with 6+ years of experience building and leading complex,
-              production-grade SaaS products — currently serving as Technical Team Lead at
-              berto.ai and Lead Software Engineer at HappyTenant. My core focus is the
-              intersection of AI and product engineering: integrating LLMs into real-world
-              SaaS workflows that solve real problems for real users.
-            </p>
-          </div>
-
-          <div class="row">
-            <div class="col-lg-4 aos-init aos-animate" data-aos="fade-right">
-              <img
-                src="./Muhammad Zunair_files/front 1.png"
-                class="img-fluid"
-                alt=""
-              />
-            </div>
-            <div
-              class="col-lg-8 pt-4 pt-lg-0 content aos-init aos-animate"
-              data-aos="fade-left"
-            >
-              <div class="row">
-                <div class="col-lg-6">
-                  <ul>
-                    <li>
-                      <i class="icofont-rounded-right"></i>
-                      <strong>Name:</strong> Muhammad Zunair
-                    </li>
-                    <li>
-                      <i class="icofont-rounded-right"></i>
-                      <strong>Website:</strong>
-                      <a href="https://zunair-dev.github.io/portfolio/">
-                        muhammad-zunair/portfolio
-                      </a>
-                    </li>
-                    <li>
-                      <i class="icofont-rounded-right"></i>
-                      <strong>Phone:</strong> +92 304 4885908
-                    </li>
-                    <li>
-                      <i class="icofont-rounded-right"></i>
-                      <strong>City:</strong> Dubai, UAE
-                    </li>
-                  </ul>
-                </div>
-                <div class="col-lg-6">
-                  <ul>
-                    <li>
-                      <i class="icofont-rounded-right"></i>
-                      <strong>Age:</strong> 27
-                    </li>
-                    <li>
-                      <i class="icofont-rounded-right"></i>
-                      <strong>Degree:</strong> BSCS
-                    </li>
-                    <li>
-                      <i class="icofont-rounded-right"></i>
-                      <strong>Email:</strong> zunair.dev@gmail.com
-                    </li>
-                    <li>
-                      <i class="icofont-rounded-right"></i>
-                      <strong>Top Skills:</strong> RoR · AI/LLM · Full Stack
-                    </li>
-                  </ul>
-                </div>
-              </div>
-              <p>
-                At berto.ai, I serve as Technical Team Lead, building an AI-native CRM that
-                thinks ahead of the pipeline — surfacing insights, automating follow-ups, and
-                helping revenue teams move faster. I own technical direction end to end:
-                architecture, engineering execution, and team leadership.<br /><br />
-                At HappyTenant, I lead the architecture and full-stack development of a
-                multi-tenant Real Estate SaaS platform used by property managers, landlords,
-                and tenants across the UAE — shipping AI-powered features, payment systems
-                (Stripe, Telr, Direct Debit), marketplace integrations, and scalable APIs
-                serving both web and mobile clients.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-      <!-- End About Section -->
-
-      <!-- ======= Facts Section ======= -->
-      <section id="facts" class="facts">
-        <div class="container">
-          <div class="section-title">
-            <h2>Facts</h2>
-            <p></p>
-          </div>
-
-          <div class="row no-gutters">
-            <div
-              class="col-lg-3 col-md-6 d-md-flex align-items-md-stretch aos-init aos-animate"
-              data-aos="fade-up"
-              data-aos-delay="200"
-            >
-              <div class="count-box">
-                <i class="icofont-file-ruby"></i>
-                <span data-toggle="counter-up">16</span>
-                <p><strong>ROR webapps</strong></p>
-              </div>
-            </div>
-
-            <div
-              class="col-lg-3 col-md-6 d-md-flex align-items-md-stretch aos-init aos-animate"
-              data-aos="fade-up"
-              data-aos-delay="300"
-            >
-              <div class="count-box">
-                <i class="icofont-link"></i>
-                <span data-toggle="counter-up">54</span>
-                <p><strong>REST APIs</strong></p>
-              </div>
-            </div>
-
-            <div
-              class="col-lg-3 col-md-6 d-md-flex align-items-md-stretch aos-init aos-animate"
-              data-aos="fade-up"
-              data-aos-delay="200"
-            >
-              <div class="count-box">
-                <i class="icofont-database"></i>
-                <span data-toggle="counter-up">45</span>
-                <p><strong>Database Tasks</strong></p>
-              </div>
-            </div>
-
-            <div
-              class="col-lg-3 col-md-6 d-md-flex align-items-md-stretch aos-init aos-animate"
-              data-aos="fade-up"
-              data-aos-delay="200"
-            >
-              <div class="count-box">
-                <i class="icofont-brand-android-robot"></i>
-                <span data-toggle="counter-up">5</span>
-                <p><strong>REACT Projects</strong></p>
-              </div>
-            </div>
-
-            <div
-              class="col-lg-3 col-md-6 d-md-flex align-items-md-stretch aos-init aos-animate"
-              data-aos="fade-up"
-            >
-              <div class="count-box">
-                <i class="icofont-web"></i>
-                <span data-toggle="counter-up">15</span>
-                <p><strong>WordPress Sites</strong></p>
-              </div>
-            </div>
-
-            <div
-              class="col-lg-3 col-md-6 d-md-flex align-items-md-stretch aos-init aos-animate"
-              data-aos="fade-up"
-              data-aos-delay="100"
-            >
-              <div class="count-box">
-                <i class="icofont-file-python"></i>
-                <span data-toggle="counter-up">20</span>
-                <p><strong>Python Projects</strong></p>
-              </div>
-            </div>
-
-            <div
-              class="col-lg-3 col-md-6 d-md-flex align-items-md-stretch aos-init aos-animate"
-              data-aos="fade-up"
-              data-aos-delay="200"
-            >
-              <div class="count-box">
-                <i class="icofont-console"></i>
-                <span data-toggle="counter-up">70</span>
-                <p><strong>Programming Tasks</strong> C++ &amp; C</p>
-              </div>
-            </div>
-
-            <div
-              class="col-lg-3 col-md-6 d-md-flex align-items-md-stretch aos-init aos-animate"
-              data-aos="fade-up"
-              data-aos-delay="200"
-            >
-              <div class="count-box">
-                <i class="icofont-smart-phone"></i>
-                <span data-toggle="counter-up">12</span>
-                <p><strong>Java Desktop Apps</strong></p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-      <!-- End Facts Section -->
-
-      <!-- ======= Skills Section ======= -->
-      <section id="skills" class="skills section-bg">
-        <div class="container">
-          <div class="section-title">
-            <h2>Skills</h2>
-            <p></p>
-          </div>
-
-          <div class="row skills-content">
-            <div class="col-lg-12 aos-init aos-animate" data-aos="fade-up">
-              <div id="skillstaken">
-                <ul class="skills-list">
-                  <li>Ruby on Rails</li>
-                  <li>Ruby</li>
-                  <li>AI / LLM Integration</li>
-                  <li>OpenAI API</li>
-                  <li>REST APIs</li>
-                  <li>Grape API</li>
-                  <li>GraphQL</li>
-                  <li>Multi-tenant SaaS</li>
-                  <li>System Architecture</li>
-                  <li>Technical Leadership</li>
-                  <li>React</li>
-                  <li>JavaScript</li>
-                  <li>Hotwire / Turbo</li>
-                  <li>Hotwire / Stimulus</li>
-                  <li>Tailwind CSS</li>
-                  <li>Bootstrap</li>
-                  <li>Stripe</li>
-                  <li>Telr</li>
-                  <li>Direct Debit</li>
-                  <li>QuickBooks</li>
-                  <li>Twilio</li>
-                  <li>Firebase</li>
-                  <li>PostgreSQL</li>
-                  <li>Redis</li>
-                  <li>Sidekiq</li>
-                  <li>RSpec</li>
-                  <li>Docker</li>
-                  <li>AWS</li>
-                  <li>CI/CD</li>
-                  <li>GIT and GitLab</li>
-                  <li>Agile Methodology</li>
-                  <li>Code Review</li>
-                  <li>Team Mentoring</li>
-                  <li>Python</li>
-                  <li>Java</li>
-                </ul>
-              </div>
-            </div>
-
-            <div
-              class="col-lg-12 aos-init aos-animate"
-              data-aos="fade-up"
-              data-aos-delay="100"
-            ></div>
-          </div>
-        </div>
-      </section>
-      <!-- End Skills Section -->
-
-      <!-- ======= Resume Section ======= -->
-      <section id="resume" class="resume">
-        <div class="container">
-          <div class="section-title oper-krna">
-            <h2>Resume</h2>
-          </div>
-
-          <div class="row">
-            <div class="col-lg-12 aos-init aos-animate" data-aos="fade-up">
-              <h3 class="resume-title">Education</h3>
-
-              <div class="resume-item">
-                <h4>Computer Science</h4>
-                <!-- ======= <h5>2017 - 2021</h5> ======= -->
-                <p>
-                  <em
-                    >UNIVERSITY OF ENGINEERING &amp; TECHNOLOGY LAHORE,
-                    Pakistan</em
-                  >
-                </p>
-              </div>
-            </div>
-            <div class="col-lg-12 aos-init aos-animate" data-aos="fade-up">
-              <br />
-            </div>
-            <div
-              class="col-lg-12 aos-init aos-animate"
-              data-aos="fade-up"
-              data-aos-delay="100"
-            >
-              <h3 class="resume-title">Professional Experience</h3>
-
-              <div class="resume-item">
-                <h4>Technical Team Lead</h4>
-                <h5>09/2025 - Present</h5>
-                <p>
-                  <em><b>berto.ai</b> | Full Time | Remote · Dubai, UAE</em>
-                </p>
-                <p>
-                  Building an AI-native CRM that thinks ahead of the pipeline — surfacing insights, automating
-                  follow-ups, and helping revenue teams move faster. Own technical direction end to end: architecture,
-                  engineering execution, and team leadership.
-                </p>
-              </div>
-
-              <div class="resume-item">
-                <h4>Lead Software Engineer</h4>
-                <h5>06/2025 - Present</h5>
-                <p>
-                  <em><b>HappyTenant</b> | Full Time | Remote · Dubai, UAE</em>
-                </p>
-                <p>
-                  Leading the architecture and full-stack development of a multi-tenant Real Estate SaaS platform
-                  serving property managers, landlords, and tenants across the UAE.
-                </p>
-                <ul>
-                  <li>Building AI-powered features including an intelligent Help Center using LLMs (OpenAI), enabling natural language support at scale</li>
-                  <li>Designing and developing a full payment infrastructure supporting Stripe, Telr, and Direct Debit — handling invoicing, VAT, and reconciliation</li>
-                  <li>Architecting RESTful and Grape APIs consumed by web and mobile clients</li>
-                  <li>Building and integrating a real estate marketplace enabling property listings and lead management at scale</li>
-                  <li>Owning architecture decisions across a modular Rails codebase (30+ domain packs)</li>
-                  <li>Reviewing PRs, setting code quality standards, and mentoring engineers</li>
-                  <li>Integrating external services: QuickBooks, Firebase, Twilio, Bayut, Dubizzle, and OpenAI</li>
-                </ul>
-              </div>
-
-              <div class="resume-item">
-                <h4>Senior Software Engineer</h4>
-                <h5>06/2024 - 05/2025</h5>
-                <p>
-                  <em><b>HappyTenant</b> | Full Time | Remote · Dubai, UAE</em>
-                </p>
-                <p>
-                  Joined to help scale HappyTenant's Real Estate SaaS platform.
-                </p>
-                <ul>
-                  <li>Contributed to core platform architecture and multi-tenant infrastructure</li>
-                  <li>Built and maintained key features across the property management lifecycle</li>
-                  <li>Integrated third-party services and ensured high performance across the stack</li>
-                  <li>Collaborated with cross-functional teams to deliver scalable, reliable software</li>
-                </ul>
-              </div>
-
-              <div class="resume-item">
-                <h4>Senior Software Engineer</h4>
-                <h5>02/2023 - 07/2024</h5>
-                <p>
-                  <em><b>Techverx</b> | Full Time | Hybrid </em>
-                </p>
-                <p>
-                  As a Full Stack Ruby on Rails Developer at Techverx, I am providing my services as Full stack developer and actively
-                  involved in various facets of web development projects. In my current capacity, my responsibilities include:
-                  
-                  "Development": Spearheading the creation of cutting-edge web applications using Ruby on Rails (RoR). Continuously
-                  working on feature development, bug fixes, and application improvements.
-                  
-                  "Code Quality": Championing code quality and ensuring adherence to coding standards. Conducting regular code reviews to
-                  maintain high-quality software.
-                  
-                  "Deployment": Overseeing the deployment process, with a focus on streamlining and optimizing the delivery of web
-                  applications. Collaborating with DevOps teams for reliable deployment pipelines.
-                  
-                  "Client Communication": Maintaining open and productive communication with clients. Gathering and translating their
-                  requirements, providing project updates, and addressing queries or concerns. Dedication to achieving client
-                  satisfaction.
-                  
-                  "Team Communication": Active participation in cross-functional teams and Agile-based development processes. Engaging in
-                  daily stand-up meetings, sprint planning, and retrospectives to ensure efficient project management and collaboration.
-                </p>
-              </div>
-
-              <div class="resume-item">
-                <h4>Software Engineer</h4>
-                <h5>07/2021 - 10/2022</h5>
-                <p>
-                  <em><b>Xprolabs</b> | Full Time | On Site </em>
-                </p>
-                <p>
-                  In my role as a developer, I focused on delivering high-quality code, meeting project deadlines, and providing accurate
-                  time estimates for tasks. My responsibilities also included client communication and fostering strong team collaboration
-                  within agile-based development processes. This role allowed me to hone my technical skills and contribute to project
-                  success.
-                  
-                  In addition to my development responsibilities, I took on the role of lead back-end developer. This encompassed ensuring
-                  deliverables met high standards of code quality, and providing time estimations for tasks. My ability to facilitate
-                  client communication and encourage strong team collaboration within agile-based development processes was instrumental
-                  in our project's success.
-                  
-                  Furthermore, I actively participated in the training department in 2022, where I played a crucial role in on-boarding
-                  new joiners. I shared my knowledge and expertise with incoming team members, helping them integrate smoothly into our
-                  company culture and workflows.
-                </p>
-
-                <h4>Associate Software Engineer</h4>
-                <h5>01/2020 - 06/2021</h5>
-                <p> 
-                  <em><b>Xprolabs</b> | Full Time | On Site </em>
-                </p>
-                <p>
-                  As an Associate Software Engineer, I started on a journey to learn Ruby on Rails, during which I successfully completed
-                  my probation period. In this role, I sharpened my skills in writing clean, maintainable, and efficient code. I also
-                  played an integral part in designing robust, scalable, and secure features. My contributions extended across all phases
-                  of the development life-cycle, where I actively participated in project planning, coding, testing, and deployment with
-                  DevOps lead.
-                  
-                  This experience was instrumental in developing a strong foundation in software engineering, equipping me with the skills
-                  and knowledge to create high-quality code and contribute to the development of robust and secure software features. It
-                  was a pivotal chapter in my career that laid the groundwork for future accomplishments. and expertise with incoming team members, helping them integrate smoothly into our
-                  company culture and workflows.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-      <!-- End Resume Section -->
-
-      <!-- ======= Portfolio Section ======= -->
-      <section id="portfolio" class="portfolio section-bg">
-        <div class="container">
-          <div class="section-title">
-            <h2>Portfolio</h2>
-            <p></p>
-          </div>
-
-          <div class="row aos-init aos-animate" data-aos="fade-up">
-            <div class="col-lg-12 d-flex justify-content-center">
-              <ul id="portfolio-flters">
-                <li data-filter="*" class="filter-active">All</li>
-                <li data-filter=".filter-app">App</li>
-
-                <li data-filter=".filter-web">Web</li>
-              </ul>
-            </div>
-          </div>
-
-          <div
-            class="row portfolio-container aos-init aos-animate"
-            data-aos="fade-up"
-            data-aos-delay="100"
-            style="position: relative; height: 1150px"
-          >
-            <div
-              class="col-lg-4 col-md-6 portfolio-item filter-web"
-              style="position: absolute; left: 0px; top: 0px"
-            >
-              <div class="portfolio-wrap">
-                <img
-                  src="./Muhammad Zunair_files/ss.png"
-                  style="width: 400px; height: 200px"
-                  class="img-fluid"
-                  alt=""
-                />
-                <div class="portfolio-text">
-                  <h2>Smart Stitchers</h2>
-                  <br />
-                </div>
-                <div class="portfolio-links">
-                  <a
-                    href="./Muhammad Zunair_files/ss.png"
-                    data-gall="portfolioGallery"
-                    class="venobox vbox-item"
-                    title="Smart Stitchers"
-                    ><i class="icofont-expand"></i
-                  ></a>
-                </div>
-              </div>
-            </div>
-
-            <div
-              class="col-lg-4 col-md-6 portfolio-item filter-web"
-              style="position: absolute; left: 380px; top: 0px"
-            >
-              <div class="portfolio-wrap">
-                <img
-                  src="./Muhammad Zunair_files/atlet.png"
-                  style="width: 400px; height: 200px"
-                  class="img-fluid"
-                  alt=""
-                />
-                <div class="portfolio-text">
-                  <h2>ATLET</h2>
-                  <br />
-                </div>
-                <div class="portfolio-links">
-                  <a
-                    href="./Muhammad Zunair_files/atlet.png"
-                    data-gall="portfolioGallery"
-                    class="venobox vbox-item"
-                    title="ATLET"
-                    ><i class="icofont-expand"></i
-                  ></a>
-                </div>
-              </div>
-            </div>
-
-            <div
-              class="col-lg-4 col-md-6 portfolio-item filter-web"
-              style="position: absolute; left: 760px; top: 0px"
-            >
-              <div class="portfolio-wrap">
-                <img
-                  src="./Muhammad Zunair_files/txmt.png"
-                  style="width: 400px; height: 200px"
-                  class="img-fluid"
-                  alt=""
-                />
-                <div class="portfolio-text">
-                  <h2>Taxmatt</h2>
-                  <br />
-                </div>
-                <div class="portfolio-links">
-                  <a
-                    href="./Muhammad Zunair_files/txmt.png"
-                    data-gall="portfolioGallery"
-                    class="venobox vbox-item"
-                    title="taxmatt"
-                    ><i class="icofont-expand"></i
-                  ></a>
-                </div>
-              </div>
-            </div>
-
-            <div
-              class="col-lg-4 col-md-6 portfolio-item filter-web"
-              style="position: absolute; left: 0px; top: 230px"
-            >
-              <div class="portfolio-wrap">
-                <img
-                  src="./Muhammad Zunair_files/mind.png"
-                  style="width: 400px; height: 200px"
-                  class="img-fluid"
-                  alt=""
-                />
-                <div class="portfolio-text">
-                  <h2>Mindful Unicorn</h2>
-                  <br />
-                </div>
-                <div class="portfolio-links">
-                  <a
-                    href="./Muhammad Zunair_files/mind.png"
-                    data-gall="portfolioGallery"
-                    class="venobox vbox-item"
-                    title="Mindful Unicorn"
-                    ><i class="icofont-expand"></i
-                  ></a>
-                </div>
-              </div>
-            </div>
-
-            <div
-              class="col-lg-4 col-md-6 portfolio-item filter-web"
-              style="position: absolute; left: 380px; top: 230px"
-            >
-              <div class="portfolio-wrap">
-                <img
-                  src="./Muhammad Zunair_files/lzrpro.png"
-                  style="width: 400px; height: 200px"
-                  class="img-fluid"
-                  alt=""
-                />
-                <div class="portfolio-text">
-                  <h2>Lazr pro</h2>
-                  <br />
-                </div>
-                <div class="portfolio-links">
-                  <a
-                    href="./Muhammad Zunair_files/lzrpro.png"
-                    data-gall="portfolioGallery"
-                    class="venobox vbox-item"
-                    title="Lazr pro"
-                    ><i class="icofont-expand"></i
-                  ></a>
-                </div>
-              </div>
-            </div>
-
-            <div
-              class="col-lg-4 col-md-6 portfolio-item filter-app"
-              style="position: absolute; left: 760px; top: 230px"
-            >
-              <div class="portfolio-wrap">
-                <img
-                  src="./Muhammad Zunair_files/bmi.jpg"
-                  class="img-fluid"
-                  style="width: 400px; height: 200px"
-                  alt=""
-                />
-                <div class="portfolio-text">
-                  <h2>BMI Calculator</h2>
-                  <br />
-                </div>
-                <div class="portfolio-links">
-                  <a
-                    href="./Muhammad Zunair_files/bmi.jpg"
-                    data-gall="portfolioGallery"
-                    class="venobox vbox-item"
-                    title="BMI Calculator "
-                    ><i class="icofont-expand"></i
-                  ></a>
-                </div>
-              </div>
-            </div>
-
-            <div
-              class="col-lg-4 col-md-6 portfolio-item filter-app"
-              style="position: absolute; left: 0px; top: 460px"
-            >
-              <div class="portfolio-wrap">
-                <img
-                  src="./Muhammad Zunair_files/cepi.png"
-                  class="img-fluid"
-                  style="width: 400px; height: 200px"
-                  alt=""
-                />
-                <div class="portfolio-text">
-                  <h2>CEPI Pakistan</h2>
-                  <br />
-                </div>
-                <div class="portfolio-links">
-                  <a
-                    href="./Muhammad Zunair_files/cepi.png"
-                    data-gall="portfolioGallery"
-                    class="venobox vbox-item"
-                    title="BMI Calculator "
-                    ><i class="icofont-expand"></i
-                  ></a>
-                </div>
-              </div>
-            </div>
-
-            <div
-              class="col-lg-4 col-md-6 portfolio-item filter-app"
-              style="position: absolute; left: 380px; top: 460px"
-            >
-              <div class="portfolio-wrap">
-                <img
-                  src="./Muhammad Zunair_files/ofaofa.png"
-                  class="img-fluid"
-                  style="width: 400px; height: 200px"
-                  alt=""
-                />
-                <div class="portfolio-text">
-                  <h2>OFAOFA</h2>
-                  <br />
-                </div>
-                <div class="portfolio-links">
-                  <a
-                    href="./Muhammad Zunair_files/ofaofa.png"
-                    data-gall="portfolioGallery"
-                    class="venobox vbox-item"
-                    title="BMI Calculator "
-                    ><i class="icofont-expand"></i
-                  ></a>
-                </div>
-              </div>
-            </div>
-
-            <div
-              class="col-lg-4 col-md-6 portfolio-item filter-app"
-              style="position: absolute; left: 760px; top: 460px"
-            >
-              <div class="portfolio-wrap">
-                <img
-                  src="./Muhammad Zunair_files/swapbook.png"
-                  class="img-fluid"
-                  style="width: 400px; height: 200px"
-                  alt=""
-                />
-                <div class="portfolio-text">
-                  <h2>Book Swap</h2>
-                  <br />
-                </div>
-                <div class="portfolio-links">
-                  <a
-                    href="./Muhammad Zunair_files/swapbook.png"
-                    data-gall="portfolioGallery"
-                    class="venobox vbox-item"
-                    title="BMI Calculator "
-                    ><i class="icofont-expand"></i
-                  ></a>
-                </div>
-              </div>
-            </div>
-
-            <div
-              class="col-lg-4 col-md-6 portfolio-item filter-app"
-              style="position: absolute; left: 0px; top: 690px"
-            >
-              <div class="portfolio-wrap">
-                <img
-                  src="./Muhammad Zunair_files/clima.png"
-                  style="width: 400px; height: 200px"
-                  class="img-fluid"
-                  alt=""
-                />
-                <div class="portfolio-text">
-                  <h2>Clima</h2>
-                  <br />
-                </div>
-                <div class="portfolio-links">
-                  <a
-                    href="./Muhammad Zunair_files/clima.png"
-                    data-gall="portfolioGallery"
-                    class="venobox vbox-item"
-                    title="Clima "
-                    ><i class="icofont-expand"></i
-                  ></a>
-                </div>
-              </div>
-            </div>
-
-            <div
-              class="col-lg-4 col-md-6 portfolio-item filter-app"
-              style="position: absolute; left: 380px; top: 690px"
-            >
-              <div class="portfolio-wrap">
-                <img
-                  src="./Muhammad Zunair_files/ffc.png"
-                  style="width: 400px; height: 200px"
-                  class="img-fluid"
-                  alt=""
-                />
-                <div class="portfolio-text">
-                  <h2>Flash Chat</h2>
-                  <br />
-                </div>
-                <div class="portfolio-links">
-                  <a
-                    href="./Muhammad Zunair_files/ffc.png"
-                    data-gall="portfolioGallery"
-                    class="venobox vbox-item"
-                    title=" Flash Chat "
-                    ><i class="icofont-expand"></i
-                  ></a>
-                </div>
-              </div>
-            </div>
-
-            <div
-              class="col-lg-4 col-md-6 portfolio-item filter-app"
-              style="position: absolute; left: 760px; top: 690px"
-            >
-              <div class="portfolio-wrap">
-                <img
-                  src="./Muhammad Zunair_files/quiz.jpg"
-                  style="width: 400px; height: 200px"
-                  class="img-fluid"
-                  alt=""
-                />
-                <div class="portfolio-text">
-                  <h2>Quizler</h2>
-                  <br />
-                </div>
-                <div class="portfolio-links">
-                  <a
-                    href="./Muhammad Zunair_files/quiz.jpg"
-                    data-gall="portfolioGallery"
-                    class="venobox vbox-item"
-                    title="Quizler "
-                    ><i class="icofont-expand"></i
-                  ></a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-      <!-- End Portfolio Section -->
-
-      <!-- ======= Services Section ======= -->
-      <section id="services" class="services">
-        <div class="container">
-          <div class="section-title">
-            <h2>Top Skills</h2>
-            <p></p>
-          </div>
-
-          <div class="row">
-            <div
-              class="col-lg-4 col-md-6 icon-box aos-init"
-              data-aos="fade-up"
-              data-aos-delay="200"
-            >
-              <div class="icon"><i class="bx bx-diamond"></i></div>
-              <h4 class="title">
-                <a href="https://zunair-dev.github.io/portfolio/"
-                  >Ruby on Rails</a
-                >
-              </h4>
-              <p class="description">
-                Production-grade SaaS platforms with modular architecture, multi-tenancy, and scalable APIs.
-              </p>
-            </div>
-            <div
-              class="col-lg-4 col-md-6 icon-box aos-init"
-              data-aos="fade-up"
-              data-aos-delay="100"
-            >
-              <div class="icon"><i class="bx bx-brain"></i></div>
-              <h4 class="title">
-                <a href="https://zunair-dev.github.io/portfolio/"
-                  >AI / LLM Integration</a
-                >
-              </h4>
-              <p class="description">Integrating LLMs (OpenAI) into real-world SaaS workflows — intelligent features, automation, and natural language interfaces.</p>
-            </div>
-            <div class="col-lg-4 col-md-6 icon-box aos-init" data-aos="fade-up">
-              <div class="icon"><i class="bx bx-link"></i></div>
-              <h4 class="title">
-                <a href="https://zunair-dev.github.io/portfolio/"
-                  >API Development</a
-                >
-              </h4>
-              <p class="description">RESTful and Grape APIs serving web and mobile clients, with third-party integrations at scale.</p>
-            </div>
-            <div
-              class="col-lg-4 col-md-6 icon-box aos-init"
-              data-aos="fade-up"
-              data-aos-delay="300"
-            >
-              <div class="icon"><i class="bx bx-group"></i></div>
-              <h4 class="title">
-                <a href="https://zunair-dev.github.io/portfolio/"
-                  >Technical Leadership
-                </a>
-              </h4>
-              <p class="description">
-                Owning architecture decisions, leading engineering teams, conducting code reviews, and mentoring engineers.
-              </p>
-            </div>
-            <div
-              class="col-lg-4 col-md-6 icon-box aos-init"
-              data-aos="fade-up"
-              data-aos-delay="400"
-            >
-              <div class="icon"><i class="bx bx-credit-card"></i></div>
-              <h4 class="title">
-                <a href="https://zunair-dev.github.io/portfolio/">Payment Systems</a>
-              </h4>
-              <p class="description">
-                Full payment infrastructure with Stripe, Telr, and Direct Debit — invoicing, VAT, and reconciliation.
-              </p>
-            </div>
-            <div
-              class="col-lg-4 col-md-6 icon-box aos-init"
-              data-aos="fade-up"
-              data-aos-delay="500"
-            >
-              <div class="icon"><i class="bx bxl-react"></i></div>
-              <h4 class="title">
-                <a href="https://zunair-dev.github.io/portfolio/">Full Stack Development</a>
-              </h4>
-              <p class="description">
-                End-to-end product engineering with React, Hotwire/Turbo, and modern frontend stacks.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-      <!-- End Services Section -->
-
-      <!-- ======= Testimonials Section ======= -->
-      <!--<section id="testimonials" class="testimonials section-bg">
- 
-</div>
-
+    <!-- TICKER -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>Ruby on Rails</span><i>✦</i><span>LLM integration</span><i>✦</i><span>Multi-tenant SaaS</span><i>✦</i>
+        <span>Stripe · Telr · Direct Debit</span><i>✦</i><span>Grape &amp; REST APIs</span><i>✦</i><span>Next.js</span><i>✦</i>
+        <span>React Native</span><i>✦</i><span>PostgreSQL</span><i>✦</i><span>Sidekiq</span><i>✦</i><span>Technical leadership</span><i>✦</i>
+        <span>Ruby on Rails</span><i>✦</i><span>LLM integration</span><i>✦</i><span>Multi-tenant SaaS</span><i>✦</i>
+        <span>Stripe · Telr · Direct Debit</span><i>✦</i><span>Grape &amp; REST APIs</span><i>✦</i><span>Next.js</span><i>✦</i>
+        <span>React Native</span><i>✦</i><span>PostgreSQL</span><i>✦</i><span>Sidekiq</span><i>✦</i><span>Technical leadership</span><i>✦</i>
       </div>
-    </section> --><!-- End Testimonials Section -->
-
-      <section id="contact" class="contact">
-        <div class="container">
-          <div class="section-title">
-            <span>Contact Me</span>
-            <h2>Contact Me</h2>
-            <p></p>
-          </div>
-
-          <div class="row">
-            <div class="col-lg-12">
-              <div class="row">
-                <div class="col-md-12">
-                  <div class="info-box">
-                    <i class="bx bx-share-alt"></i>
-                    <h3>Social Profiles</h3>
-                    <div class="social-links">
-                      <a
-                        href="https://www.facebook.com/zunairZe/"
-                        class="facebook"
-                        ><i class="bx bxl-facebook"></i
-                      ></a>
-                      <a
-                        href="https://www.instagram.com/zunair_ze"
-                        class="instagram"
-                        ><i class="bx bxl-instagram"></i
-                      ></a>
-                      <a
-                        href="https://api.whatsapp.com/send/?phone=923044885908&amp;text=I%27m+from+your+website&amp;app_absent=0"
-                        class="google-plus"
-                        ><i class="bx bxl-whatsapp"></i
-                      ></a>
-                      <a
-                        href="https://www.linkedin.com/in/zunairze/"
-                        class="linkedin"
-                        ><i class="bx bxl-linkedin"></i
-                      ></a>
-                      <a href="https://github.com/zunair-dev" class="github"
-                        ><i class="bx bxl-github"></i
-                      ></a>
-                    </div>
-                  </div>
-                </div>
-                <div class="col-md-4">
-                  <div class="info-box color-hover mt-4">
-                    <i class="bx bx-envelope"></i>
-                    <h3>Email Me</h3>
-                    <p>zunair.dev@gmail.com</p>
-                  </div>
-                </div>
-                <div class="col-md-4">
-                  <div class="info-box color-hover mt-4">
-                    <i class="bx bx-phone-call"></i>
-                    <h3>Call Me</h3>
-                    <p>+92 304 4885908</p>
-                  </div>
-                </div>
-                <div class="col-md-4">
-                  <div class="info-box color-hover mt-4">
-                    <i class="bx bxl-whatsapp"></i>
-                    <h3>Whatsapp Me</h3>
-                    <p>+92 304 4885908</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-      <!-- End Contact Me Section -->
-    </main>
-    <!-- End #main -->
-    <div class="scroll-to-top">
-      <a href="#top">
-        <i class="fas fa-chevron-up"></i>
-      </a>
     </div>
 
-    <!-- Vendor JS Files -->
-    <script src="./Muhammad Zunair_files/jquery.min.js"></script>
-    <script src="./Muhammad Zunair_files/bootstrap.bundle.min.js"></script>
-    <script src="./Muhammad Zunair_files/jquery.easing.min.js"></script>
-    <script src="./Muhammad Zunair_files/validate.js"></script>
-    <script src="./Muhammad Zunair_files/jquery.waypoints.min.js"></script>
-    <script src="./Muhammad Zunair_files/counterup.min.js"></script>
-    <script src="./Muhammad Zunair_files/isotope.pkgd.min.js"></script>
-    <script src="./Muhammad Zunair_files/venobox.min.js"></script>
-    <script src="./Muhammad Zunair_files/owl.carousel.min.js"></script>
-    <script src="./Muhammad Zunair_files/typed.min.js"></script>
-    <script src="./Muhammad Zunair_files/aos.js"></script>
+    <!-- WORK -->
+    <section class="section" id="work">
+      <header class="section-head reveal">
+        <p class="num">01</p>
+        <h2>Selected work</h2>
+        <p class="section-note">Products I lead today, and things I build on my own time.</p>
+      </header>
 
-    <!-- Template Main JS File -->
-    <script src="./Muhammad Zunair_files/main.js"></script>
+      <div class="work">
+        <article class="card feature reveal" style="--accent-local: var(--accent)">
+          <div class="card-top">
+            <span class="tag">Now · Technical Team Lead</span>
+            <span class="year">2025 —</span>
+          </div>
+          <h3>berto.ai</h3>
+          <p class="card-sub">An AI-native CRM that thinks ahead of the pipeline.</p>
+          <p>
+            Berto surfaces insights, automates follow-ups and helps revenue teams move faster.
+            I own the technical direction end to end: architecture, engineering execution and the team.
+            The product's AI lives in the workflow itself — chat tools, agents and MCP integrations that act on CRM data instead of summarising it.
+          </p>
+          <ul class="chips"><li>Rails</li><li>LLM agents</li><li>MCP</li><li>Team leadership</li></ul>
+          <div class="card-art" aria-hidden="true">
+            <div class="pipeline">
+              <span style="--w:92%">Lead</span>
+              <span style="--w:71%">Qualified</span>
+              <span style="--w:48%">Proposal</span>
+              <span style="--w:30%" class="hot">Won</span>
+            </div>
+          </div>
+        </article>
 
-    <style type="text/css" data-typed-js-css="true">
-      .typed-cursor {
-        opacity: 1;
-      }
-      .typed-cursor.typed-cursor--blink {
-        animation: typedjsBlink 0.7s infinite;
-        -webkit-animation: typedjsBlink 0.7s infinite;
-        animation: typedjsBlink 0.7s infinite;
-      }
-      @keyframes typedjsBlink {
-        50% {
-          opacity: 0;
-        }
-      }
-      @-webkit-keyframes typedjsBlink {
-        0% {
-          opacity: 1;
-        }
-        50% {
-          opacity: 0;
-        }
-        100% {
-          opacity: 1;
-        }
-      }
-      .nav-menu ul li.active {
-        background-color: #007bff; /* Change this to your desired highlight color */
-        color: #fff; /* Change this to your desired text color */
-      }
-    </style>
+        <article class="card feature reveal">
+          <div class="card-top">
+            <span class="tag">Now · Lead Software Engineer</span>
+            <span class="year">2024 —</span>
+          </div>
+          <h3>HappyTenant</h3>
+          <p class="card-sub">Multi-tenant real estate SaaS for the UAE.</p>
+          <p>
+            Property managers, landlords and tenants run their whole lifecycle on it. I lead architecture across a
+            modular Rails codebase of 30+ domain packs, built the payment infrastructure (Stripe, Telr, Direct Debit — invoicing,
+            VAT and reconciliation), an LLM-powered help centre, and marketplace integrations with Bayut and Dubizzle.
+          </p>
+          <ul class="chips"><li>Rails</li><li>Grape APIs</li><li>Payments</li><li>OpenAI</li><li>QuickBooks</li></ul>
+          <div class="card-art" aria-hidden="true">
+            <div class="ledger">
+              <div><span>Rent · Unit 1204</span><b>AED 8,500</b></div>
+              <div><span>VAT 5%</span><b>AED 425</b></div>
+              <div class="ok"><span>Direct Debit · settled</span><b>✓</b></div>
+            </div>
+          </div>
+        </article>
 
-    <script>
-      // Get all the navigation links
-      const navLinks = document.querySelectorAll(".nav-menu ul li");
+        <a class="card side reveal" href="https://github.com/zunair-dev/splitwise" target="_blank" rel="noopener">
+          <div class="card-top"><span class="tag">Side project</span><span class="year">2026</span></div>
+          <h3>Zplitwise <span class="arrow" aria-hidden="true">↗</span></h3>
+          <p>Group expense sharing across web and mobile. Rails API, Next.js App Router portal and an Expo React Native app in one pnpm monorepo.</p>
+          <ul class="chips"><li>Rails API</li><li>Next.js</li><li>Expo</li></ul>
+        </a>
 
-      // Add a click event listener to each link
-      navLinks.forEach((link) => {
-        link.addEventListener("click", () => {
-          // Remove the "active" class from all links
-          navLinks.forEach((navLink) => {
-            navLink.classList.remove("active");
-          });
+        <a class="card side reveal" href="https://github.com/zunair-dev/terminal" target="_blank" rel="noopener">
+          <div class="card-top"><span class="tag">Tooling</span><span class="year">2026</span></div>
+          <h3>Terminal <span class="arrow" aria-hidden="true">↗</span></h3>
+          <p>One screen to watch a whole dev stack. A single-file Go TUI that tails every service, colourises logs, funnels errors into one pane and shows what's up, starting or down.</p>
+          <ul class="chips"><li>Go</li><li>tview</li><li>Developer tools</li></ul>
+        </a>
 
-          // Add the "active" class to the clicked link
-          link.classList.add("active");
-        });
-      });
+        <a class="card side reveal" href="https://github.com/zunair-dev/url-shortener" target="_blank" rel="noopener">
+          <div class="card-top"><span class="tag">Open source</span><span class="year">2025</span></div>
+          <h3>URL Shortener <span class="arrow" aria-hidden="true">↗</span></h3>
+          <p>A performant Rails + PostgreSQL shortening service with visit analytics — referrer, user agent and IP — behind a clean REST API.</p>
+          <ul class="chips"><li>Rails</li><li>PostgreSQL</li><li>REST</li></ul>
+        </a>
+      </div>
 
-      // Function to highlight the active link based on scroll position
-      function highlightActiveLink() {
-        const sections = document.querySelectorAll("section"); // Get all sections
-        const navLinks = document.querySelectorAll(".nav-menu ul li"); // Get navigation links
+      <details class="archive reveal">
+        <summary>Earlier work, 2019 – 2023 <span aria-hidden="true">+</span></summary>
+        <ul>
+          <li><b>Lazr Pro</b> <span>Rails</span></li>
+          <li><b>Taxmatt</b> <span>Rails</span></li>
+          <li><b>ATLET</b> <span>Rails</span></li>
+          <li><b>Mindful Unicorn</b> <span>Rails</span></li>
+          <li><b>OFAOFA</b> <span>Web</span></li>
+          <li><b>CEPI Pakistan</b> <span>Web</span></li>
+          <li><b>Smart Stitchers</b> <span>Web</span></li>
+          <li><b>Book Swap</b> <span>Mobile</span></li>
+          <li><b>HRMS</b> <span>Rails</span></li>
+          <li><b>Hotwire chat</b> <span>Turbo · Stimulus</span></li>
+        </ul>
+      </details>
+    </section>
 
-        sections.forEach((section, index) => {
-          const sectionTop = section.offsetTop - 50; // Adjust offset as needed
-          const sectionHeight = section.clientHeight;
-          const scrollY = window.scrollY;
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience">
+      <header class="section-head reveal">
+        <p class="num">02</p>
+        <h2>Experience</h2>
+        <p class="section-note">From learning Rails on probation to leading two product teams.</p>
+      </header>
 
-          if (scrollY >= sectionTop && scrollY < sectionTop + sectionHeight) {
-            // Add the "active" class to the corresponding link
-            navLinks[index].classList.add("active");
-          } else {
-            // Remove the "active" class from other links
-            navLinks[index].classList.remove("active");
-          }
-        });
-      }
+      <ol class="timeline">
+        <li class="reveal">
+          <time>Sep 2025 — now</time>
+          <div>
+            <h3>Technical Team Lead <span>· berto.ai</span></h3>
+            <p>Leading engineering for an AI-native CRM. Architecture, delivery and people — across backend, web, mobile, AI chat tools and agents.</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <time>Jun 2025 — now</time>
+          <div>
+            <h3>Lead Software Engineer <span>· HappyTenant</span></h3>
+            <p>Own architecture decisions across 30+ domain packs. Built the LLM help centre, the payment stack and the marketplace. Set code-quality standards, review PRs and mentor engineers.</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <time>Jun 2024 — May 2025</time>
+          <div>
+            <h3>Senior Software Engineer <span>· HappyTenant</span></h3>
+            <p>Joined to scale the platform: core multi-tenant infrastructure, property-lifecycle features and third-party integrations.</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <time>Feb 2023 — Jul 2024</time>
+          <div>
+            <h3>Senior Software Engineer <span>· Techverx</span></h3>
+            <p>Full-stack Rails for client products: feature delivery, code reviews, deployment pipelines with DevOps, and direct client communication.</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <time>Jan 2020 — Oct 2022</time>
+          <div>
+            <h3>Associate → Software Engineer <span>· Xprolabs</span></h3>
+            <p>Learned Rails, became lead back-end developer, and ran onboarding for new joiners in the training department.</p>
+          </div>
+        </li>
+        <li class="reveal edu">
+          <time>2017 — 2021</time>
+          <div>
+            <h3>BS Computer Science <span>· UET Lahore</span></h3>
+            <p>University of Engineering &amp; Technology, Lahore.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
 
-      // Add a scroll event listener to update the active link on scroll
-      window.addEventListener("scroll", highlightActiveLink);
-    </script>
-  </body>
+    <!-- APPROACH -->
+    <section class="section" id="approach">
+      <header class="section-head reveal">
+        <p class="num">03</p>
+        <h2>How I work</h2>
+        <p class="section-note">A few things I hold to, whatever the stack.</p>
+      </header>
+
+      <div class="principles">
+        <div class="principle reveal">
+          <span class="p-num">i.</span>
+          <h3>AI belongs inside the workflow.</h3>
+          <p>An LLM earns its place when it takes an action a person would otherwise do by hand — log the call, draft the follow-up, reconcile the invoice. Chat on the side is a starting point, not the product.</p>
+        </div>
+        <div class="principle reveal">
+          <span class="p-num">ii.</span>
+          <h3>Boring foundations, ambitious features.</h3>
+          <p>Postgres, Rails, Sidekiq and well-shaped domains let a small team move fast for years. Clever goes where users can feel it.</p>
+        </div>
+        <div class="principle reveal">
+          <span class="p-num">iii.</span>
+          <h3>Money code gets extra care.</h3>
+          <p>Payments, VAT and reconciliation are where trust is won or lost. Idempotent, auditable, and tested against the ugly edge cases first.</p>
+        </div>
+        <div class="principle reveal">
+          <span class="p-num">iv.</span>
+          <h3>Teams ship, not heroes.</h3>
+          <p>Clear ownership, kind and specific code review, and written decisions. My job as a lead is to make the next engineer faster than me.</p>
+        </div>
+      </div>
+
+      <div class="stack reveal">
+        <div>
+          <h4>Backend</h4>
+          <p>Ruby on Rails · Grape · GraphQL · PostgreSQL · Redis · Sidekiq · RSpec</p>
+        </div>
+        <div>
+          <h4>AI</h4>
+          <p>OpenAI API · LLM tool-calling · AI agents · MCP servers · natural-language help centres</p>
+        </div>
+        <div>
+          <h4>Frontend &amp; mobile</h4>
+          <p>Next.js · React · Hotwire (Turbo, Stimulus) · Tailwind · React Native / Expo</p>
+        </div>
+        <div>
+          <h4>Integrations &amp; infra</h4>
+          <p>Stripe · Telr · Direct Debit · QuickBooks · Twilio · Firebase · Docker · AWS · CI/CD</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+      <p class="num reveal">04</p>
+      <h2 class="reveal">Have something<br><em>worth building?</em></h2>
+      <p class="reveal lede">I'm open to conversations about AI products, SaaS architecture, and leading engineering teams.</p>
+      <div class="contact-row reveal">
+        <button class="email" type="button" data-copy="zunair.dev@gmail.com" aria-label="Copy email address">
+          <span>zunair.dev@gmail.com</span>
+          <small data-copy-label>Click to copy</small>
+        </button>
+      </div>
+      <ul class="socials reveal">
+        <li><a href="https://www.linkedin.com/in/zunairze/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+        <li><a href="https://github.com/zunair-dev" target="_blank" rel="noopener">GitHub ↗</a></li>
+        <li><a href="https://api.whatsapp.com/send/?phone=923044885908&amp;text=Hi%20Zunair%2C%20I%27m%20reaching%20out%20from%20zunair.dev" target="_blank" rel="noopener">WhatsApp ↗</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>© <span data-year>2026</span> Muhammad Zunair · Dubai</p>
+    <p class="foot-hint">Psst — press <kbd>/</kbd> or <kbd>⌘K</kbd></p>
+  </footer>
+
+  <!-- COMMAND PALETTE -->
+  <div class="palette" role="dialog" aria-modal="true" aria-label="Command menu" hidden>
+    <div class="palette-box">
+      <div class="palette-input">
+        <span aria-hidden="true">›</span>
+        <input type="text" placeholder="Type a command or search…" aria-label="Command" autocomplete="off" spellcheck="false">
+        <kbd>esc</kbd>
+      </div>
+      <ul class="palette-list" role="listbox"></ul>
+      <p class="palette-foot"><span>↑↓ navigate</span><span>↵ select</span><span>try “hire”</span></p>
+    </div>
+  </div>
+
+  <div class="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/site.js" defer></script>
+</body>
 </html>
