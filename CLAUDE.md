@@ -34,3 +34,5 @@ Push to `master`; GitHub Pages deploys automatically.
 - The agent demo is illustrative; keep it labelled as such and don't present its numbers as real customer data.
 - Keep it dependency-free and respect `prefers-reduced-motion`.
 - Only state facts about work and employers that are already public.
+
+- When changing `site.css` or `site.js`, bump the `?v=` tag on their links in `index.html` (Pages caches assets for 10 minutes).
