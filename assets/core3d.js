@@ -4,8 +4,6 @@ import * as THREE from 'https://unpkg.com/three@0.160.0/build/three.module.js';
 const stage = document.querySelector('.hero-stage');
 const canvas = document.querySelector('.core-canvas');
 const tip = document.querySelector('.core-tip');
-const elProcessed = document.querySelector('[data-processed]');
-const elBooked = document.querySelector('[data-booked]');
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 const C = { amber: 0xf59e0b, orange: 0xea580c, deep: 0xc2410c, green: 0x12b76a, slate: 0x475569 };
@@ -123,14 +121,6 @@ function init() {
   const points = new THREE.Points(pGeo, pMat);
   world.add(points);
 
-  /* ---- counters ---- */
-  let processed = 1280 + Math.floor(Math.random() * 200), booked = Math.floor(processed * 0.17), arrivals = 0;
-  const showCounts = (bump) => {
-    elProcessed.textContent = processed.toLocaleString('en-US');
-    elBooked.textContent = booked.toLocaleString('en-US');
-    if (bump) [elProcessed, elBooked].forEach((e) => { e.classList.remove('bump'); void e.offsetWidth; e.classList.add('bump'); });
-  };
-  showCounts(false);
 
   /* ---- theme ---- */
   const applyTheme = () => {
@@ -180,9 +170,7 @@ function init() {
 
   function fireBurst() {
     pulse = 1; burst = 1.6;
-    const add = 20 + Math.floor(Math.random() * 15), b = Math.max(3, Math.round(add * 0.2));
-    processed += add; booked += b; showCounts(true);
-    tip.textContent = `⚡ ${add} leads processed → ${b} meetings booked`;
+    tip.textContent = '⚡ captured → enriched → scored → booked';
     const r = stage.getBoundingClientRect(), v = new THREE.Vector3(); core.getWorldPosition(v); v.project(camera);
     tip.style.left = ((v.x + 1) / 2) * r.width + 'px'; tip.style.top = ((-v.y + 1) / 2) * r.height - 70 + 'px';
     tip.classList.add('show'); clearTimeout(fireBurst.t); fireBurst.t = setTimeout(hideTip, 2200);
@@ -228,7 +216,7 @@ function init() {
       const p = P[i];
       p.t += dt * p.spd * mult;
       if (p.t >= 1) {
-        if (!p.out) { p.out = true; p.t = 0; p.dir = randDir(); arrivals++; if (arrivals % 6 === 0) { processed++; if (arrivals % 30 === 0) booked++; showCounts(false); } }
+        if (!p.out) { p.out = true; p.t = 0; p.dir = randDir(); }
         else spawn(p, false);
       }
       let r, c;

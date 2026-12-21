@@ -31,6 +31,6 @@ Push to `master`; GitHub Pages deploys automatically.
 ## Conventions
 
 - When changing `site.css`, `site.js` or `core3d.js`, bump the `?v=` tag on their links in `index.html` (Pages caches assets for 10 minutes). Rename image files when replacing them.
-- The agent demo and hero counters are illustrative; keep them labelled as such and never present them as real customer data.
+- The agent demo and hero node labels are illustrative; never add counters or numbers that could pass for real customer data.
 - Respect `prefers-reduced-motion`.
 - Only state facts about work and employers that are already public.
