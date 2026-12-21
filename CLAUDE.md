@@ -4,19 +4,19 @@ Guidance for Claude Code when working in this repository.
 
 ## Overview
 
-Single-page static portfolio for Muhammad Zunair, served by GitHub Pages at `www.zunair.dev` (set in `CNAME`). No build step, no framework, no dependencies — hand-written HTML, CSS and vanilla JS.
+Single-page static portfolio for Muhammad Zunair, served by GitHub Pages at `www.zunair.dev` (set in `CNAME`). No build step, no framework, hand-written HTML, CSS and JS. The only external code is Three.js, loaded as an ES module from unpkg for the hero.
 
-The previous Bootstrap/jQuery template site is preserved on the `legacy-2026` branch.
+Earlier designs live in git history; the original Bootstrap template site is on the `legacy-2026` branch.
 
 ## Structure
 
-- `index.html` — all content. Two-column layout: a sticky left `header.side` (name, role, section nav, socials) and a scrolling right `main` (About, "What I build" agent demo, Experience, Projects, Contact), plus the command palette markup
-- `assets/site.css` — all styles; dark only. Tokens at the top (`--acc` lime, `--acc-2` violet). Collapses to one column under 960px
-- `assets/site.js` — Dubai clock, cursor spotlight, active-section nav, scroll reveal, count-up stats, copy email, the scripted agent demo (`TASKS` array: each task has `ask`, `tools`, `answer`, `bullets`), and the ⌘K / `/` command palette (`commands` array; "Hire Zunair" fires confetti)
-- `assets/img/` — `zunair.webp` (photo), `berto-home.webp` and `happytenant.webp` (product screenshots, 1400px WebP), `work/*.webp` (earlier client work, 960x540)
-- `assets/favicon.svg`
+- `index.html` — all content: floating pill nav, hero (copy + 3D canvas), outcomes, about (swinging badge + word-reveal statement), work (berto.ai and HappyTenant case studies, Zplitwise phone mockup, Terminal log mockup), agent demo, experience timeline, toolbox, earlier-work gallery, contact, command palette, lightbox
+- `assets/site.css` — all styles. Light theme by default; dark via the toggle (`data-theme` on `<html>`, saved in `localStorage`). Tokens at the top
+- `assets/site.js` — clock, theme toggle (fires a `themechange` event), scroll progress, nav hide/active, reveal, count-up, rotating word, word-by-word statement, badge spring physics, screenshot tilt, terminal feed, agent demo (`TASKS`), lightbox, copy email, command palette (`commands`)
+- `assets/core3d.js` — Three.js hero: shader core, orbit rings with hoverable nodes (`RINGS` labels), lead particles, drag to orbit, click the core for a burst. Pauses off-screen. A CSS fallback shows if WebGL fails
+- `assets/img/` — `zunair-2026.webp` (photo), `berto-home.webp`, `happytenant.webp` (product screenshots), `work/*.webp` (earlier client work)
 
-Fonts: Geist and Geist Mono from Google Fonts.
+Fonts: Bricolage Grotesque (display), Inter (body), JetBrains Mono (labels), from Google Fonts.
 
 ## Development
 
@@ -30,9 +30,7 @@ Push to `master`; GitHub Pages deploys automatically.
 
 ## Conventions
 
-- Add a role or project: copy an `<li class="item">` in the Experience or Projects list.
-- The agent demo is illustrative; keep it labelled as such and don't present its numbers as real customer data.
-- Keep it dependency-free and respect `prefers-reduced-motion`.
+- When changing `site.css`, `site.js` or `core3d.js`, bump the `?v=` tag on their links in `index.html` (Pages caches assets for 10 minutes). Rename image files when replacing them.
+- The agent demo and hero counters are illustrative; keep them labelled as such and never present them as real customer data.
+- Respect `prefers-reduced-motion`.
 - Only state facts about work and employers that are already public.
-
-- When changing `site.css` or `site.js`, bump the `?v=` tag on their links in `index.html` (Pages caches assets for 10 minutes).
