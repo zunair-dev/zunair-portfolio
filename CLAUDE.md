@@ -13,7 +13,7 @@ The previous Bootstrap/jQuery template site is preserved on the `legacy-2026` br
 - `index.html` — all content. Two-column layout: a sticky left `header.side` (name, role, section nav, socials) and a scrolling right `main` (About, "What I build" agent demo, Experience, Projects, Contact), plus the command palette markup
 - `assets/site.css` — all styles; dark only. Tokens at the top (`--acc` lime, `--acc-2` violet). Collapses to one column under 960px
 - `assets/site.js` — Dubai clock, cursor spotlight, active-section nav, scroll reveal, count-up stats, copy email, the scripted agent demo (`TASKS` array: each task has `ask`, `tools`, `answer`, `bullets`), and the ⌘K / `/` command palette (`commands` array; "Hire Zunair" fires confetti)
-- `assets/img/` — `zunair.webp` (photo), `berto.webp` and `happytenant.webp` (product screenshots, 1400px WebP), `work/*.webp` (earlier client work, 960x540)
+- `assets/img/` — `zunair.webp` (photo), `berto-home.webp` and `happytenant.webp` (product screenshots, 1400px WebP), `work/*.webp` (earlier client work, 960x540)
 - `assets/favicon.svg`
 
 Fonts: Geist and Geist Mono from Google Fonts.
