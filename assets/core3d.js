@@ -8,7 +8,7 @@ const elProcessed = document.querySelector('[data-processed]');
 const elBooked = document.querySelector('[data-booked]');
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-const C = { indigo: 0x5b4bff, violet: 0x9b5cff, coral: 0xff6a3d, green: 0x12b76a, amber: 0xf5a524 };
+const C = { amber: 0xf59e0b, orange: 0xea580c, deep: 0xc2410c, green: 0x12b76a, slate: 0x475569 };
 
 let renderer;
 try {
@@ -49,7 +49,7 @@ function init() {
   world.add(coreGroup);
 
   const coreMat = new THREE.ShaderMaterial({
-    uniforms: { uTime: { value: 0 }, uPulse: { value: 0 }, cA: { value: new THREE.Color(C.indigo) }, cB: { value: new THREE.Color(C.coral) } },
+    uniforms: { uTime: { value: 0 }, uPulse: { value: 0 }, cA: { value: new THREE.Color(C.amber) }, cB: { value: new THREE.Color(C.deep) } },
     vertexShader: `
       varying vec3 vN; varying vec3 vP; uniform float uTime; uniform float uPulse;
       void main() {
@@ -72,18 +72,18 @@ function init() {
   const core = new THREE.Mesh(new THREE.IcosahedronGeometry(1.05, 5), coreMat);
   coreGroup.add(core);
 
-  const wireMat = new THREE.LineBasicMaterial({ color: C.violet, transparent: true, opacity: 0.55 });
+  const wireMat = new THREE.LineBasicMaterial({ color: C.orange, transparent: true, opacity: 0.55 });
   const wire = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.IcosahedronGeometry(1.5, 1)), wireMat);
   coreGroup.add(wire);
 
-  const glow = new THREE.Sprite(new THREE.SpriteMaterial({ map: glowTexture('rgba(124,100,255,0.85)'), blending: THREE.AdditiveBlending, depthWrite: false, transparent: true }));
+  const glow = new THREE.Sprite(new THREE.SpriteMaterial({ map: glowTexture('rgba(251,146,60,0.7)'), blending: THREE.AdditiveBlending, depthWrite: false, transparent: true }));
   glow.scale.set(6, 6, 1);
   coreGroup.add(glow);
 
   /* ---- orbit rings with nodes ---- */
   const RINGS = [
-    { r: 2.6, tilt: [0.2, 0, 0.15], color: C.coral, speed: 0.22, labels: ['Sarah M. · new lead from web form', 'Omar K. · lead score 92', 'Priya S. · replied to follow-up', 'Alma Realty · enriched'] },
-    { r: 3.35, tilt: [-0.55, 0.3, -0.25], color: C.violet, speed: -0.16, labels: ['Voice agent · calling a cold lead', 'Follow-up agent · 14 drafts ready', 'Scoring agent · 23 deals scored', 'Chat assistant · 3 actions taken'] },
+    { r: 2.6, tilt: [0.2, 0, 0.15], color: C.orange, speed: 0.22, labels: ['Sarah M. · new lead from web form', 'Omar K. · lead score 92', 'Priya S. · replied to follow-up', 'Alma Realty · enriched'] },
+    { r: 3.35, tilt: [-0.55, 0.3, -0.25], color: C.slate, speed: -0.16, labels: ['Voice agent · calling a cold lead', 'Follow-up agent · 14 drafts ready', 'Scoring agent · 23 deals scored', 'Chat assistant · 3 actions taken'] },
     { r: 4.1, tilt: [0.9, -0.2, 0.4], color: C.green, speed: 0.11, labels: ['Unit 1204 · rent paid AED 8,500', 'Direct Debit · settled', 'Invoice #4821 · VAT reconciled', 'Meeting booked · Tue 10:00'] },
   ];
   const nodes = [];
@@ -112,7 +112,7 @@ function init() {
   const N = 320;
   const pos = new Float32Array(N * 3), col = new Float32Array(N * 3);
   const P = [];
-  const cIn = new THREE.Color(C.coral), cOut = new THREE.Color(C.green), cTmp = new THREE.Color();
+  const cIn = new THREE.Color(C.orange), cOut = new THREE.Color(C.green), cTmp = new THREE.Color();
   const randDir = () => { const u = Math.random() * 2 - 1, th = Math.random() * Math.PI * 2, s = Math.sqrt(1 - u * u); return new THREE.Vector3(s * Math.cos(th), u, s * Math.sin(th)); };
   const spawn = (p, fresh) => { p.dir = randDir(); p.r0 = 4.8 + Math.random() * 2.2; p.t = fresh ? Math.random() : 0; p.out = false; p.spd = 0.12 + Math.random() * 0.18; p.swirl = (Math.random() - 0.5) * 2.4; };
   for (let i = 0; i < N; i++) { const p = {}; spawn(p, true); P.push(p); }

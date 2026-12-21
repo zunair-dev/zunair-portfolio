@@ -264,7 +264,7 @@
   /* ---------- confetti ---------- */
   const confetti = () => {
     if (reduced) return;
-    const colors = ['#5b4bff', '#9b5cff', '#ff6a3d', '#12b76a', '#f5a524'];
+    const colors = ['#f59e0b', '#ea580c', '#c2410c', '#12b76a', '#1f2937'];
     for (let i = 0; i < 90; i++) {
       const s = document.createElement('span'); s.className = 'spark';
       s.style.left = innerWidth / 2 + 'px'; s.style.top = innerHeight / 2 + 'px'; s.style.background = colors[i % colors.length];
@@ -319,5 +319,5 @@
     else if (e.key === 'Enter') { e.preventDefault(); runSel(); }
   });
 
-  console.log('%c👋 Reading the source? %cWe should talk → ' + EMAIL, 'font:600 14px system-ui;color:#5b4bff', 'font:14px system-ui');
+  console.log('%c👋 Reading the source? %cWe should talk → ' + EMAIL, 'font:600 14px system-ui;color:#ea580c', 'font:14px system-ui');
 })();
