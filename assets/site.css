@@ -174,7 +174,7 @@ h1 a { background: linear-gradient(180deg, #fff 30%, #9a9aa6); -webkit-backgroun
 /* photo */
 .id-row { display: flex; align-items: center; gap: 14px; margin-bottom: 28px; }
 .id-row .status { margin: 0; }
-.avatar { width: 56px; height: 56px; border-radius: 50%; object-fit: cover; flex: none; border: 2px solid var(--bg); box-shadow: 0 0 0 1px var(--acc), 0 8px 24px -8px rgba(200, 255, 77, .35); }
+.avatar { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; flex: none; border: 2px solid var(--bg); box-shadow: 0 0 0 1px var(--acc), 0 8px 24px -8px rgba(200, 255, 77, .35); }
 
 /* product screenshots */
 .shot { margin-bottom: 44px; }

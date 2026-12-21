@@ -173,7 +173,7 @@
     { label: 'Projects', hint: 'go', keys: 'projects github work', run: go('#projects') },
     { label: 'Contact', hint: 'go', keys: 'contact', run: go('#contact') },
     { label: 'Copy email address', hint: 'action', keys: 'email copy', run: copyEmail },
-    { label: 'Open LinkedIn', hint: 'link', keys: 'linkedin', run: open('https://www.linkedin.com/in/zunairze/') },
+    { label: 'Open LinkedIn', hint: 'link', keys: 'linkedin', run: open('https://www.linkedin.com/in/zunair-dev/') },
     { label: 'Open GitHub', hint: 'link', keys: 'github code', run: open('https://github.com/zunair-dev') },
     { label: 'Hire Zunair', hint: '✦', keys: 'hire job offer recruit', run: () => { confetti(); toast('Great choice. Opening email…'); setTimeout(() => (location.href = 'mailto:' + EMAIL + '?subject=Let%27s%20build%20something'), 1100); } },
   ];
