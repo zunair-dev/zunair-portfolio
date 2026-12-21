@@ -52,6 +52,48 @@
   };
   $$('[data-copy]').forEach((b) => b.addEventListener('click', copyEmail));
 
+  /* scroll progress */
+  const prog = $('.progress');
+  const onScroll = () => { const h = document.documentElement.scrollHeight - innerHeight; prog.style.setProperty('--p', h > 0 ? (scrollY / h).toFixed(4) : 0); };
+  addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+  /* rotating word */
+  const rot = $('[data-rotate]');
+  if (rot && !reduced) {
+    const words = JSON.parse(rot.dataset.rotate); let wi = 0;
+    setInterval(() => {
+      rot.classList.add('out');
+      setTimeout(() => {
+        wi = (wi + 1) % words.length; rot.textContent = words[wi];
+        rot.classList.remove('out'); rot.classList.add('pre');
+        void rot.offsetWidth; rot.classList.remove('pre');
+      }, 420);
+    }, 2400);
+  }
+
+  /* 3D tilt on product screenshots */
+  if (!reduced && matchMedia('(hover: hover)').matches) {
+    $$('.frame').forEach((f) => {
+      f.addEventListener('pointermove', (e) => {
+        const r = f.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+        f.classList.add('tilting');
+        f.style.transform = `perspective(1000px) rotateX(${(0.5 - y) * 6}deg) rotateY(${(x - 0.5) * 8}deg) translateY(-4px)`;
+        f.style.setProperty('--gx', x * 100 + '%'); f.style.setProperty('--gy', y * 100 + '%');
+      });
+      f.addEventListener('pointerleave', () => { f.classList.remove('tilting'); f.style.transform = ''; });
+    });
+
+    /* magnetic buttons */
+    $$('.btn').forEach((b) => {
+      b.classList.add('magnetic');
+      b.addEventListener('pointermove', (e) => {
+        const r = b.getBoundingClientRect();
+        b.style.transform = `translate(${(e.clientX - r.left - r.width / 2) * 0.25}px, ${(e.clientY - r.top - r.height / 2) * 0.35}px)`;
+      });
+      b.addEventListener('pointerleave', () => { b.style.transform = ''; });
+    });
+  }
+
   /* lightbox */
   const lb = $('.lightbox');
   $$('[data-full]').forEach((b) => b.addEventListener('click', () => {
