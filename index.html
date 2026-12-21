@@ -40,7 +40,10 @@
     <!-- LEFT: sticky identity -->
     <header class="side">
       <div>
-        <p class="status"><span class="pulse" aria-hidden="true"></span> Dubai · <span data-clock>--:--</span> · open to conversations</p>
+        <div class="id-row">
+          <img class="avatar" src="assets/img/zunair.webp" width="160" height="160" alt="Muhammad Zunair">
+          <p class="status"><span class="pulse" aria-hidden="true"></span> Dubai · <span data-clock>--:--</span><span class="status-extra"> · open to conversations</span></p>
+        </div>
         <h1><a href="#top">Muhammad<br>Zunair</a></h1>
         <p class="role">Technical Team Lead <span>@ berto.ai</span></p>
         <p class="pitch">I build AI agents that do real work inside SaaS products — and lead the teams that ship them.</p>
@@ -48,6 +51,7 @@
         <nav class="toc" aria-label="Sections">
           <a href="#about"><span class="line"></span><span>About</span></a>
           <a href="#demo"><span class="line"></span><span>What I build</span></a>
+          <a href="#work"><span class="line"></span><span>Products</span></a>
           <a href="#experience"><span class="line"></span><span>Experience</span></a>
           <a href="#projects"><span class="line"></span><span>Projects</span></a>
           <a href="#contact"><span class="line"></span><span>Contact</span></a>
@@ -116,6 +120,31 @@
             <div class="agent-log" data-log></div>
           </div>
         </div>
+      </section>
+
+      <!-- PRODUCTS -->
+      <section id="work" class="block" aria-label="Products I lead">
+        <h2 class="label">Products I lead</h2>
+        <article class="shot">
+          <a class="frame" href="https://berto.ai" target="_blank" rel="noopener" aria-label="Visit berto.ai">
+            <span class="frame-bar" aria-hidden="true"><i></i><i></i><i></i><span>berto.ai</span></span>
+            <img src="assets/img/berto.webp" width="1400" height="875" loading="lazy" alt="berto.ai home page: the berto logo at the centre of a map of AI features, including AI voice agents, lead qualification and scoring, AI chat assistant and deal health.">
+          </a>
+          <div class="shot-text">
+            <h3><a href="https://berto.ai" target="_blank" rel="noopener">berto.ai <span class="arr">↗</span></a></h3>
+            <p>An AI-native CRM. Voice agents, lead scoring, deal health, email drafts and an AI chat assistant that acts on CRM data. I lead the engineering team building it.</p>
+          </div>
+        </article>
+        <article class="shot">
+          <a class="frame" href="https://www.happytenant.ae" target="_blank" rel="noopener" aria-label="Visit HappyTenant">
+            <span class="frame-bar" aria-hidden="true"><i></i><i></i><i></i><span>happytenant.ae</span></span>
+            <img src="assets/img/happytenant.webp" width="1400" height="875" loading="lazy" alt="HappyTenant home page: 'You don't need more tools. You need one intelligent property management platform', above dashboard cards for listings, unit status, top landlords and a channel manager.">
+          </a>
+          <div class="shot-text">
+            <h3><a href="https://www.happytenant.ae" target="_blank" rel="noopener">HappyTenant <span class="arr">↗</span></a></h3>
+            <p>Property management for the UAE: leases, payments and service requests in one platform. I lead its architecture, payments and AI features.</p>
+          </div>
+        </article>
       </section>
 
       <!-- EXPERIENCE -->
@@ -195,6 +224,17 @@
             </div>
           </li>
         </ul>
+        <h3 class="sublabel">Earlier client work, 2020 – 2023</h3>
+        <ul class="gallery">
+          <li><button type="button" data-full="assets/img/work/lzrpro.webp"><img src="assets/img/work/lzrpro.webp" width="960" height="540" loading="lazy" alt="Lazr Pro storefront showing a green golf rangefinder"></button><b>Lazr Pro</b><span>E-commerce · rangefinders</span></li>
+          <li><button type="button" data-full="assets/img/work/txmt.webp"><img src="assets/img/work/txmt.webp" width="960" height="540" loading="lazy" alt="TaxMatt Accountants website hero"></button><b>TaxMatt</b><span>Accountancy firm website</span></li>
+          <li><button type="button" data-full="assets/img/work/atlet.webp"><img src="assets/img/work/atlet.webp" width="960" height="540" loading="lazy" alt="ATLET sportswear store hero with a runner"></button><b>ATLET</b><span>Sportswear store</span></li>
+          <li><button type="button" data-full="assets/img/work/mind.webp"><img src="assets/img/work/mind.webp" width="960" height="540" loading="lazy" alt="Mindful Unicorn clothing brand home page"></button><b>Mindful Unicorn</b><span>Clothing brand · mental health</span></li>
+          <li><button type="button" data-full="assets/img/work/ss.webp"><img src="assets/img/work/ss.webp" width="960" height="540" loading="lazy" alt="Smart Stitcher menswear store home page"></button><b>Smart Stitcher</b><span>Menswear store</span></li>
+          <li><button type="button" data-full="assets/img/work/ofaofa.webp"><img src="assets/img/work/ofaofa.webp" width="960" height="540" loading="lazy" alt="OFAOFA coupon app screens"></button><b>OFAOFA</b><span>Coupon app</span></li>
+          <li><button type="button" data-full="assets/img/work/cepi.webp"><img src="assets/img/work/cepi.webp" width="960" height="540" loading="lazy" alt="CEPI Pakistan mobile app screens"></button><b>CEPI Pakistan</b><span>Member app</span></li>
+          <li><button type="button" data-full="assets/img/work/swapbook.webp"><img src="assets/img/work/swapbook.webp" width="960" height="540" loading="lazy" alt="Book Swap mobile app screens"></button><b>Book Swap</b><span>Book exchange app</span></li>
+        </ul>
         <a class="more" href="https://github.com/zunair-dev" target="_blank" rel="noopener">More on GitHub <span class="arr">↗</span></a>
       </section>
 
@@ -227,6 +267,7 @@
       <p class="palette-foot"><span>↑↓ navigate</span><span>↵ select</span><span>try “hire”</span></p>
     </div>
   </div>
+  <dialog class="lightbox" aria-label="Screenshot"><button type="button" class="lb-close" aria-label="Close">✕</button><img alt=""></dialog>
   <div class="toast" role="status" aria-live="polite"></div>
 
   <script src="assets/site.js" defer></script>

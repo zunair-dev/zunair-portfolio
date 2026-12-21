@@ -52,6 +52,14 @@
   };
   $$('[data-copy]').forEach((b) => b.addEventListener('click', copyEmail));
 
+  /* lightbox */
+  const lb = $('.lightbox');
+  $$('[data-full]').forEach((b) => b.addEventListener('click', () => {
+    const img = $('img', lb); img.src = b.dataset.full; img.alt = $('img', b).alt; lb.showModal();
+  }));
+  $('.lb-close').addEventListener('click', () => lb.close());
+  lb.addEventListener('click', (e) => { if (e.target === lb) lb.close(); });
+
   /* ---------- agent demo ---------- */
   const TASKS = [
     {
@@ -160,6 +168,7 @@
   const commands = [
     { label: 'About', hint: 'go', keys: 'about bio', run: go('#about') },
     { label: 'Run the agent demo', hint: 'go', keys: 'demo agent ai build', run: () => { go('#demo')(); run(current); } },
+    { label: 'Products I lead', hint: 'go', keys: 'products berto happytenant screenshots', run: go('#work') },
     { label: 'Experience', hint: 'go', keys: 'experience resume cv career', run: go('#experience') },
     { label: 'Projects', hint: 'go', keys: 'projects github work', run: go('#projects') },
     { label: 'Contact', hint: 'go', keys: 'contact', run: go('#contact') },
